@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">易支道</string>
+    <string name="notification_listener_label">易支道支付通知辅助记账</string>
+    <string name="nav_dashboard">总览</string>
+    <string name="nav_ledger">记账</string>
+    <string name="nav_budget">预算</string>
+    <string name="nav_agent">助手</string>
+    <string name="cd_add_transaction">记一笔</string>
+    <string name="cd_settings">偏好设置</string>
+    <string name="cd_toggle_theme">切换深浅色模式</string>
+    <string name="cd_send_message">发送消息</string>
+    <string name="cd_close">关闭</string>
+    <string name="cd_account">账号管理</string>
+    <string name="cd_manage_categories">管理自定义分类</string>
+    <string name="cd_onboarding_guide">新手引导</string>
+    <string name="keep_alive_channel_name">后台记账守护</string>
+    <string name="keep_alive_channel_desc">保持支付通知监听在息屏与后台持续稳定运行</string>
+    <string name="keep_alive_notif_title">易支道正在后台守护自动记账</string>
+    <string name="keep_alive_notif_body">实时监听微信与支付宝扣款通知，点按查看账本</string>
+</resources>
